@@ -1,0 +1,11 @@
+feature,importance
+hour_enc,1.5724505
+total_system_ridership,0.9227345
+line_enc,0.3329662
+zone_enc,0.31537825
+year,0.23038831
+phase_enc,0.18052353
+is_covid_year,0.13952686
+month,0.12083711
+corridor_enc,0.079420775
+metro_nearby,0.00046162642

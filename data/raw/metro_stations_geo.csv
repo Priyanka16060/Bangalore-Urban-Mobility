@@ -1,0 +1,16 @@
+station_name,line,phase,lat,lon,launch_year,base_ridership
+Baiyappanahalli,Purple,1,12.9855,77.6603,2011,18000
+MG Road,Purple,1,12.9762,77.6078,2011,35000
+Indiranagar,Purple,1,12.9784,77.6408,2011,28000
+Whitefield (Kadugodi),Purple,2,12.9698,77.7499,2023,22000
+Hope Farm,Purple,2,12.9752,77.7229,2023,14000
+Majestic (KBS),Both,1,12.9773,77.5716,2011,65000
+Rajajinagar,Green,1,12.9911,77.5521,2015,19000
+Kengeri,Green,1,12.9055,77.4822,2015,21000
+Mysore Road,Green,1,12.9527,77.5238,2015,16000
+JP Nagar,Green,2,12.9077,77.5832,2021,17000
+Silk Board,Yellow,2,12.9176,77.6229,2024,25000
+Electronic City,Yellow,2,12.8399,77.677,2024,28000
+Hebbal,Blue,2,13.0354,77.5971,2025,20000
+Nagawara,Blue,2,13.0436,77.6195,2025,15000
+Tumkur Road,Green,2,13.0194,77.5345,2021,13000

@@ -1,0 +1,16 @@
+corridor_name,zone,metro_line,phase2_year,base_congestion,improvement_pct,pre_phase2_congestion,post_phase2_congestion,congestion_change_pct,verdict
+Whitefield-Baiyappanahalli,East,Purple,2023.0,8.2,0.22,7.504930555555556,8.734166666666667,16.38,Worsened
+Silk Board-KR Puram (ORR),South-East,Yellow,2024.0,9.1,0.12,8.16311111111111,9.281944444444443,13.71,Worsened
+MG Road-Trinity,Central,Purple,2011.0,6.5,0.3,,5.758174603174603,,Phase 1 — Pre-dates Analysis
+Hebbal-Nagawara,North,Blue,2025.0,7.8,0.15,7.8563425925925925,8.971388888888889,14.19,Worsened
+Mysore Road-Kengeri,West,Green,2015.0,6.2,0.25,,5.829166666666667,,Phase 1 — Pre-dates Analysis
+Koramangala-BTM Layout,South,,,8.5,0.05,,,,Phase 1 — Pre-dates Analysis
+Bannerghatta Road,South,,,7.9,0.04,,,,Phase 1 — Pre-dates Analysis
+Hosur Road-Electronic City,South-East,Yellow,2024.0,8.8,0.18,8.062833333333334,9.087499999999999,12.71,Worsened
+Outer Ring Road (Marathahalli),East,Yellow,2024.0,9.3,0.1,8.245722222222222,9.327083333333333,13.11,Worsened
+Bellary Road-Hebbal,North,Blue,2025.0,7.1,0.2,7.554444444444444,8.678333333333335,14.88,Worsened
+Old Airport Road,East,Purple,2023.0,7.6,0.18,7.233958333333334,8.63638888888889,19.39,Worsened
+Tumkur Road,North-West,Green,2021.0,7.0,0.22,6.179305555555556,7.730222222222222,25.1,Worsened
+Sarjapur Road,South-East,,,8.6,0.03,,,,Phase 1 — Pre-dates Analysis
+Yelahanka-Hebbal,North,Blue,2025.0,6.8,0.14,7.387731481481482,8.6775,17.46,Worsened
+JP Nagar-Jayanagar,South,Green,2021.0,6.9,0.2,6.154722222222222,7.771722222222222,26.27,Worsened
